@@ -37,7 +37,7 @@
 
 ## 🔥 About Me
 
-- 🎓 Software Engineering student @ **FAST NUCES**
+- 🎓 Software Engineering student @ **CECOS University**
 - 💻 Freelance & personal full-stack projects enthusiast
 - 🌍 Passionate about scalable systems & developer tooling
 - 🚀 Exploring **DevOps**: CI/CD, Docker, Infrastructure as Code
